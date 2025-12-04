@@ -55,7 +55,12 @@ int main() {
 		}
 
 	}
-
+	cout << "Nama : Reyhan Fajar Akbar Al Aqmal" << endl;
+	cout << "NIM : 25104410091" << endl;
+	cout << "Prodi : Teknik Informatika 1A" << endl;
+	cout << "Tugas Praktikum 4" << endl;
+	cout << " " << endl;
+	
 	cout << "--- Program Perkalian Matriks 3x3 ---" << endl;
 	tampilkanMatriks(matriksA, "A");
 	tampilkanMatriks(matriksB, "B");
@@ -65,3 +70,4 @@ int main() {
 
 	return 0;
 }
+
